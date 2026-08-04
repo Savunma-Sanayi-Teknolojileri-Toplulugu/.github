@@ -1,0 +1,132 @@
+name: Maintainer görev tanımı
+description: TSSTT maintainer'ları için yapılandırılmış araştırma ve geliştirme görevi.
+title: "[Task]: "
+labels:
+  - "status: awaiting-approval"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bu şablon, planlı TSSTT görevlerinin kurumsal ve doğrulanabilir
+        biçimde tanımlanması için maintainer'lar tarafından kullanılır.
+
+  - type: textarea
+    id: mission
+    attributes:
+      label: Mission
+      description: Görevin başarması gereken somut sonuç.
+    validations:
+      required: true
+
+  - type: textarea
+    id: importance
+    attributes:
+      label: Why This Matters
+      description: Savunma teknolojileri ve açık kaynak kullanıcıları açısından önemi.
+    validations:
+      required: true
+
+  - type: textarea
+    id: beneficiaries
+    attributes:
+      label: Who Benefits
+      description: Çıktıyı kullanacak kişi veya gruplar.
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Required Deliverable
+      description: Teslim edilecek dosya, kod, veri, rapor veya testler.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Göreve dahil olan çalışmalar.
+    validations:
+      required: true
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of Scope
+      description: Özellikle yapılmaması gereken çalışmalar.
+    validations:
+      required: true
+
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and Research Boundaries
+      description: Sentetik veri, simülasyon, yetkili ortam ve savunma sınırları.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source Requirements
+      description: Kullanılması gereken birincil ve güvenilir kaynak türleri.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Görevin tamamlanmış kabul edilmesi için gereken ölçütler.
+    validations:
+      required: true
+
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation
+      description: Test, lint, kaynak doğrulama veya review yöntemi.
+    validations:
+      required: true
+
+  - type: textarea
+    id: contributor_value
+    attributes:
+      label: Contributor Value
+      description: Katkıcının kazanacağı teknik beceriler.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - Starter
+        - Intermediate
+        - Advanced
+    validations:
+      required: true
+
+  - type: input
+    id: effort
+    attributes:
+      label: Expected Effort
+      placeholder: Örnek: 4–6 saat
+    validations:
+      required: true
+
+  - type: input
+    id: maintainer
+    attributes:
+      label: Maintainer
+      placeholder: GitHub kullanıcı adı
+    validations:
+      required: true
+
+  - type: textarea
+    id: upstream
+    attributes:
+      label: Upstream Potential
+      description: Başka bir açık kaynak projeye katkı potansiyeli.

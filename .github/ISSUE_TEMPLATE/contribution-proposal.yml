@@ -1,0 +1,87 @@
+name: Katkı önerisi
+description: Mevcut bir projeye kod, dokümantasyon, test veya veri katkısı önerin.
+title: "[Contribution Proposal]: "
+labels:
+  - "status: awaiting-approval"
+body:
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: Katkı türü
+      options:
+        - Kod
+        - Dokümantasyon
+        - Test
+        - Sentetik veri
+        - Görselleştirme
+        - Şema veya politika
+        - Upstream katkı
+        - Diğer
+    validations:
+      required: true
+
+  - type: textarea
+    id: mission
+    attributes:
+      label: Katkının amacı
+      description: Hangi problemi çözeceğini kısa ve net biçimde açıklayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: Önerilen değişiklikler
+      description: Değişmesini veya eklenmesini istediğiniz dosya ve bileşenleri belirtin.
+    validations:
+      required: true
+
+  - type: textarea
+    id: value
+    attributes:
+      label: Katkının sağlayacağı değer
+      description: Kullanıcı, proje veya upstream topluluğu için katkının değerini açıklayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: validation
+    attributes:
+      label: Doğrulama planı
+      description: Test, lint, kaynak kontrolü veya başka doğrulama yöntemlerini belirtin.
+    validations:
+      required: true
+
+  - type: textarea
+    id: safety
+    attributes:
+      label: Güvenli kapsam
+      description: Çalışmanın neden yalnızca savunma, simülasyon veya yetkili laboratuvar kapsamında olduğunu açıklayın.
+    validations:
+      required: true
+
+  - type: input
+    id: issue
+    attributes:
+      label: İlgili issue veya proje
+      placeholder: Örnek: #12 veya sensor-trust-lab
+
+  - type: input
+    id: effort
+    attributes:
+      label: Tahmini çalışma süresi
+      placeholder: Örnek: 3–5 saat
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Beyanlar
+      options:
+        - label: Çalışmaya başlamadan önce maintainer onayı bekleyeceğim.
+          required: true
+        - label: Kapsam dışı veya hassas içerik paylaşmayacağım.
+          required: true
+        - label: Kaynak ve lisans haklarını doğrulayacağım.
+          required: true

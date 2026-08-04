@@ -1,0 +1,107 @@
+name: Araştırma önerisi
+description: Kaynaklı ve savunma amaçlı yeni bir araştırma çalışması önerin.
+title: "[Research Proposal]: "
+labels:
+  - "type: research"
+  - "status: needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Yeni bir araştırmaya başlamadan önce kapsam, kaynak kalitesi,
+        güvenlik sınırı ve beklenen çıktı maintainer tarafından incelenir.
+
+  - type: input
+    id: proposal_title
+    attributes:
+      label: Önerilen çalışma başlığı
+      placeholder: Kısa ve açıklayıcı bir başlık
+    validations:
+      required: true
+
+  - type: textarea
+    id: mission
+    attributes:
+      label: Çalışmanın amacı
+      description: Bu araştırmanın cevaplaması gereken temel soru nedir?
+    validations:
+      required: true
+
+  - type: textarea
+    id: importance
+    attributes:
+      label: Neden önemli?
+      description: Savunma teknolojileri, açık kaynak kullanıcıları veya Türkiye ekosistemi açısından değerini açıklayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: beneficiaries
+    attributes:
+      label: Kimler yararlanacak?
+      description: Beklenen kullanıcıları veya katkıcı gruplarını belirtin.
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Beklenen çıktı
+      description: Rapor, veri seti, kod, şema, notebook veya başka bir teslim tanımlayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Başlangıç kaynakları
+      description: Resmî dokümantasyon, standart veya birincil kaynak bağlantılarını ekleyin.
+    validations:
+      required: true
+
+  - type: textarea
+    id: safety
+    attributes:
+      label: Güvenlik ve araştırma sınırı
+      description: Sentetik veri, simülasyon veya yetkili ortam kullanımını açıklayın.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Tahmini seviye
+      options:
+        - Başlangıç
+        - Orta
+        - İleri
+        - Henüz belirlenmedi
+    validations:
+      required: true
+
+  - type: input
+    id: effort
+    attributes:
+      label: Tahmini çalışma süresi
+      placeholder: Örnek: 4–6 saat veya 2 hafta
+    validations:
+      required: true
+
+  - type: textarea
+    id: ai
+    attributes:
+      label: Yapay zekâ kullanımı
+      description: Öneri hazırlanırken AI kullanıldıysa aracı ve doğrulama yöntemini açıklayın.
+      placeholder: Kullanılmadı / Kullanılan araç ve doğrulama yöntemi
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Beyanlar
+      options:
+        - label: Gerçek askerî sistem, gizli kurum verisi veya izinsiz test sonucu paylaşmadım.
+          required: true
+        - label: Önerinin TSSTT araştırma ve güvenlik politikasına uygun olduğunu kontrol ettim.
+          required: true
+        - label: Maintainer onayı verilmeden büyük bir çalışma başlatmayacağımı kabul ediyorum.
+          required: true

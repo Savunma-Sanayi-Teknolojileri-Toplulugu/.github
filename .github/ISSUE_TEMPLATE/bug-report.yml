@@ -1,0 +1,60 @@
+name: Hata bildirimi
+description: Tekrarlanabilir bir yazılım, test, veri veya dokümantasyon hatası bildirin.
+title: "[Bug]: "
+labels:
+  - "type: bug"
+  - "status: needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Güvenlik açığı veya hassas teknik bulgu için bu formu kullanmayın.
+        SECURITY.md içindeki özel bildirim sürecini izleyin.
+
+  - type: input
+    id: component
+    attributes:
+      label: Etkilenen bileşen
+      placeholder: Dosya, modül, sürüm veya sayfa
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Hata açıklaması
+      description: Beklenen ve gerçekleşen davranışı açıklayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Yeniden üretme adımları
+      description: Yalnızca sentetik, güvenli veya yetkili ortamda uygulanabilecek adımları yazın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ortam bilgisi
+      placeholder: İşletim sistemi, Python sürümü, bağımlılıklar veya ilgili yapılandırma
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Hassas olmayan kanıtlar
+      description: Log veya ekran görüntüsünde sır, kişisel veri ve gerçek sistem bilgisi bulunmamalıdır.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Güvenlik kontrolü
+      options:
+        - label: Bu bildirim bir güvenlik açığı veya gizli bulgu içermiyor.
+          required: true
+        - label: Log ve görsellerde gizli anahtar, kişisel veri veya gerçek operasyon bilgisi bulunmuyor.
+          required: true

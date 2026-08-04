@@ -1,0 +1,44 @@
+name: Dokümantasyon düzeltmesi
+description: Teknik hata, eksik kaynak, bozuk bağlantı veya anlatım sorunu bildirin.
+title: "[Docs]: "
+labels:
+  - "type: documentation"
+  - "status: needs-triage"
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Belge veya bölüm
+      placeholder: Dosya yolu, başlık veya bağlantı
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Sorun
+      description: Teknik hata, eksik açıklama veya bozuk bağlantıyı belirtin.
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Önerilen düzeltme
+      description: Mümkünse düzeltilmiş metni veya yaklaşımı ekleyin.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Doğrulama kaynakları
+      description: Teknik değişiklik öneriyorsanız güvenilir kaynak ekleyin.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Beyan
+      options:
+        - label: Önerdiğim içeriğin kaynağını ve paylaşım hakkını kontrol ettim.
+          required: true

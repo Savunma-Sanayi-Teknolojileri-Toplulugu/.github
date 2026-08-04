@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Güvenlik açığı bildirimi
+    url: https://github.com/Savunma-Sanayi-Teknolojileri-Toplulugu/.github/blob/main/SECURITY.md
+    about: Güvenlik açıklarını veya hassas bulguları public issue olarak paylaşmayın.
+  - name: Katkı ve destek rehberi
+    url: https://github.com/Savunma-Sanayi-Teknolojileri-Toplulugu/.github/blob/main/SUPPORT.md
+    about: Issue açmadan önce destek kapsamını ve katkı kurallarını inceleyin.

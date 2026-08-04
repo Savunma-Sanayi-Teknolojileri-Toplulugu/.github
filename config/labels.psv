@@ -1,0 +1,21 @@
+type: bug|D73A4A|Tekrarlanabilir yazılım, veri veya dokümantasyon hatası
+type: research|5319E7|Kaynaklı araştırma ve analiz çalışması
+type: code|1D76DB|Kod geliştirme görevi
+type: documentation|0075CA|Dokümantasyon oluşturma veya düzeltme
+type: dataset|0E8A16|Sentetik veri üretimi ve veri kalitesi
+type: testing|FBCA04|Test, doğrulama ve kalite güvence
+status: needs-triage|D4C5F9|İlk maintainer incelemesini bekliyor
+status: awaiting-approval|FEF2C0|Çalışmaya başlama onayı bekliyor
+status: approved-to-work|C2E0C6|Katkıcı tarafından çalışılmaya hazır
+status: in-progress|BFDADC|Aktif olarak üzerinde çalışılıyor
+status: blocked|B60205|Başka bir karar veya çıktıyı bekliyor
+status: review|D4C5F9|Pull request veya maintainer incelemesinde
+status: completed|0E8A16|Kabul kriterleri karşılandı
+level: starter|7057FF|Başlangıç seviyesinde iyi tanımlanmış görev
+level: intermediate|F9D0C4|Orta seviye teknik görev
+level: advanced|B60205|İleri seviye algoritma veya mimari görevi
+good first issue|7057FF|Yeni katkıcılar için sınırları açık görev
+help wanted|008672|Dış katkı beklenen görev
+upstream-candidate|006B75|Başka bir açık kaynak projeye gönderilebilir
+maintainer-only|24292F|Yalnızca maintainer kararı veya uygulaması
+security-sensitive|B60205|Ek güvenlik incelemesi gerektirir
